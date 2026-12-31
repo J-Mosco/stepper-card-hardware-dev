@@ -8,19 +8,19 @@ Plug-in card that holds 8 stepper motor drivers for the [open source robot contr
 
 | | |
 |---|---|
-| Status | **Draft, do not order.** The schematic still needs fixes. Only the shared card section is placed; the driver sockets and connectors are not |
+| Status | **Draft, do not order.** The clear schematic faults are fixed, and some points still need a decision. Only the shared card section is placed; the driver sockets and connectors are not |
 | Size | 85 × 100 mm, 4 layers |
-| Parts | 115, $7.84 so far (59 have no price yet) |
+| Parts | 144, $7.88 so far (57 have no price yet) |
 
 ## Files
 
 **[source](source)**: what you edit
-- `kicad/`: the design. Open `Stepper Card Module.kicad_pro` in KiCad 10.
+- `kicad/`: the design. Open `Stepper Card Module.kicad_pro` in KiCad 10. The board file does not have the schematic fixes yet: run *Update PCB from Schematic* first.
 - `board.json`: the text in the 3D view
 
 **[outputs](outputs)**: what comes out
 - `schematic.pdf`: the schematic
-- `bom.csv`: parts list. 59 parts have no order number yet.
+- `bom.csv`: parts list. 57 parts have no order number yet.
 
 Gerbers, assembly files, a 3D model and simulations come once the board is routed.
 
