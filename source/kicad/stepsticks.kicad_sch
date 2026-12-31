@@ -3753,6 +3753,877 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "board_parts:TVS_FlatClamp_WSON6"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TVS_FlatClamp_WSON6"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tvs3300.pdf"
+				(at -1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Flat-clamp surge protection, TVS2700 or TVS3300, WSON-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS voltage suppressor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*WSON*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TVS_FlatClamp_WSON6_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TVS_FlatClamp_WSON6_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "board_parts:IPD90P04P4L-04"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "IPD90P04P4L-04"
+				(at 5.08 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "P-channel MOSFET, -40V, 4.3mOhm, TO-252"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "PMOS P-MOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "IPD90P04P4L-04_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 -0.381) (xy 3.683 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "IPD90P04P4L-04_1_1"
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 237.49 240.03)
@@ -4061,22 +4932,10 @@
 		(uuid "72934797-e221-4fc5-bff1-7ea9ed098f64")
 	)
 	(junction
-		(at 247.65 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "72c789e0-9975-4286-93cc-6b5593b37de3")
-	)
-	(junction
 		(at 363.22 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "74cb3a90-ed90-4bb1-9627-0dcf268f6414")
-	)
-	(junction
-		(at 240.03 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "760f61bb-2fa9-4422-b80f-3790183a5e61")
 	)
 	(junction
 		(at 30.48 157.48)
@@ -9346,7 +10205,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 20.32 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9714,7 +10573,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 81.28 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10020,7 +10879,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 30.48 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10098,7 +10957,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 81.28 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10384,7 +11243,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 20.32 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11536,7 +12395,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 30.48 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11615,7 +12474,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 365.76 198.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11693,7 +12552,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 71.12 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12595,7 +13454,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 374.65 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12800,7 +13659,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 237.49 260.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12878,7 +13737,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 299.72 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13112,7 +13971,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 30.48 248.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13169,7 +14028,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 243.84 35.56 0)
+		(at 276.86 30.48 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13180,7 +14039,7 @@
 		(fields_autoplaced yes)
 		(uuid "4a996fa0-13bb-4c93-aa6f-27e521c59c0f")
 		(property "Reference" "D2"
-			(at 243.5225 29.21 0)
+			(at 276.86 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13189,8 +14048,8 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
-			(at 243.5225 31.75 0)
+		(property "Value" "SS36"
+			(at 276.86 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13199,7 +14058,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 243.84 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -13226,6 +14085,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C16015"
+			(at 276.86 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD"
+			(at 276.86 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SS36"
+			(at 276.86 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0394"
+			(at 276.86 30.48 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14925,7 +15820,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 355.6 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15161,7 +16056,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 71.12 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15239,7 +16134,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 20.32 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15317,7 +16212,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 30.48 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15974,7 +16869,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 71.12 217.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16305,7 +17200,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 344.17 214.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16486,7 +17381,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 81.28 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17015,7 +17910,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 336.55 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17439,7 +18334,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 322.58 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17950,7 +18845,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 299.72 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18028,7 +18923,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 299.72 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18106,7 +19001,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 81.28 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18350,7 +19245,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 20.32 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19030,7 +19925,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 71.12 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19745,7 +20640,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 346.71 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20404,8 +21299,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:TVS3300DRV")
-		(at 299.72 93.98 0)
+		(lib_id "board_parts:TVS_FlatClamp_WSON6")
+		(at 299.72 93.98 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20415,7 +21310,7 @@
 		(dnp no)
 		(uuid "ea54a1d1-7620-4435-bbb6-03332ef326fc")
 		(property "Reference" "U17"
-			(at 285.242 84.074 0)
+			(at 302.26 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20425,8 +21320,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TVS3300DRV"
-			(at 285.242 86.614 0)
+		(property "Value" "TVS3300"
+			(at 302.26 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20447,7 +21342,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tvs3300.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tvs3300.pdf"
 			(at 297.18 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -20469,26 +21364,26 @@
 				)
 			)
 		)
-		(pin "7"
-			(uuid "369babdc-7c01-42a5-8c3d-ef85f62ce8a9")
-		)
-		(pin "6"
-			(uuid "0480f8f6-af4d-4f51-9861-eecdfb379e55")
-		)
-		(pin "2"
-			(uuid "969591d5-77fc-4cf7-bd13-d3e9ceedd030")
-		)
-		(pin "1"
-			(uuid "8719937e-2687-422f-a52c-4c9baba3b8b8")
-		)
 		(pin "4"
-			(uuid "97aff443-8843-4e53-b523-861ea715ef9a")
-		)
-		(pin "3"
-			(uuid "a0fa42a8-d972-4e04-a33f-aa38db380a97")
+			(uuid "8418888c-5f1f-4a63-ab37-d774dcd831c3")
 		)
 		(pin "5"
-			(uuid "3767cb14-1c96-47ca-aa30-3b6754996716")
+			(uuid "23895eeb-2933-425c-97e0-f0ce0eb00060")
+		)
+		(pin "6"
+			(uuid "524d231a-9596-4210-b64f-397c72ff0e1a")
+		)
+		(pin "1"
+			(uuid "f48baf80-e36a-4e97-9760-0f0d05292712")
+		)
+		(pin "2"
+			(uuid "f88b1ad2-86d5-4a09-be8c-a800ba865215")
+		)
+		(pin "3"
+			(uuid "fb702ef1-0518-4929-9e0e-6894b89d3a5d")
+		)
+		(pin "7"
+			(uuid "481e8b8b-4228-4b5f-88e4-03ce2ad84a06")
 		)
 		(instances
 			(project "Stepper Card Module"
@@ -20931,84 +21826,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VBUS")
-		(at 293.37 194.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fa7f968b-17cc-458f-9d2a-13cbe0aec205")
-		(property "Reference" "#PWR065"
-			(at 293.37 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 293.37 189.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 293.37 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 293.37 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 293.37 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7f4c721a-bd27-4ba0-b8f6-78be62276f26")
-		)
-		(instances
-			(project "Stepper Card Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
-					(reference "#PWR065")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 299.72 101.6 0)
 		(unit 1)
@@ -21031,7 +21848,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 299.72 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27545,6 +28362,1034 @@
 			(project "Stepper Card Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
 					(reference "#PWR0516")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 299.72 86.36) (xy 299.72 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "753a8888-5790-4ad4-95b3-7084acb9debd")
+	)
+	(wire
+		(pts
+			(xy 299.72 97.79) (xy 299.72 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f4605c2-51ef-4122-a2aa-5ce6362d66e6")
+	)
+	(symbol
+		(lib_id "board_parts:IPD90P04P4L-04")
+		(at 373.38 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "592233eb-5c6a-43ee-81cb-4b28c8c07543")
+		(property "Reference" "Q1"
+			(at 373.38 78.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IPD90P04P4L-04"
+			(at 373.38 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "P-channel MOSFET, -40V, 4.3mOhm"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C3289172"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "IPD90P04P4L04ATMA2"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "1.5379"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f3464cd0-6c34-410f-a921-79078c00717b")
+		)
+		(pin "2"
+			(uuid "1e3690ce-f83f-4790-8de7-078963516a94")
+		)
+		(pin "3"
+			(uuid "08610732-d128-4c22-a380-8b0866305c29")
+		)
+		(instances
+			(project "Stepper Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 383.54 87.63 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "992b8b27-e24d-4c2f-b447-5b87e095eb93")
+		(property "Reference" "D6"
+			(at 386.08 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BZT52C12"
+			(at 386.08 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "12V zener diode, 500mW"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C173429"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "BZT52C12"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0163"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f40d7c9-b01a-4d43-b215-1c64d174e1d5")
+		)
+		(pin "2"
+			(uuid "db27e670-8ef0-41ad-afd7-759db82c9ef6")
+		)
+		(instances
+			(project "Stepper Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 378.46 83.82) (xy 383.54 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d0a71f5-0bcc-45ad-a0dc-4dc8e737f97e")
+	)
+	(junction
+		(at 383.54 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0dfe4e2-e4b4-41dd-8efa-cca973d19360")
+	)
+	(wire
+		(pts
+			(xy 373.38 91.44) (xy 383.54 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6324b27-4b96-45f2-a2e5-73ea59461e89")
+	)
+	(junction
+		(at 373.38 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b43f95b7-6e77-462a-8fec-ce9289166f3f")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 373.38 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "755a3af0-dfa6-4f90-a220-bb46e98f060b")
+		(property "Reference" "R46"
+			(at 375.92 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 375.92 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 373.38 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 373.38 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 373.38 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 373.38 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 373.38 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-0710KL"
+			(at 373.38 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0009"
+			(at 373.38 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "879db2c1-0e76-4f43-b21f-6f7e5d4639b6")
+		)
+		(pin "2"
+			(uuid "245f7622-b090-4585-878f-116b11a07469")
+		)
+		(instances
+			(project "Stepper Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
+					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 356.87 83.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a2e7d04a-5d10-4967-a48b-7c87fb24f77a")
+		(property "Reference" "F1"
+			(at 356.87 78.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10A"
+			(at 356.87 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C136391"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JDTfuse"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "JFC2410-2100TS"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0807"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b85dfeb5-63ce-410f-a34b-bcb070bd3098")
+		)
+		(pin "2"
+			(uuid "5d8e81c1-2192-441f-9cb8-cb3670bb8ed1")
+		)
+		(instances
+			(project "Stepper Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 360.68 83.82) (xy 368.3 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3ad27c5-0027-47e7-baf7-eaf3b0478e15")
+	)
+	(wire
+		(pts
+			(xy 342.9 83.82) (xy 353.06 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92880c0c-c161-4c78-9c33-d6dd0cf20f3d")
+	)
+	(label "VBUS_IN"
+		(at 342.9 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "de09ae53-f113-44f2-a194-678e7265956c")
+	)
+	(wire
+		(pts
+			(xy 383.54 83.82) (xy 391.16 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a73b6a74-9d50-48e7-a721-f5f00ef3b6b8")
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 391.16 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1f85314c-f8e4-4ca2-9ef3-0b33a92fffc0")
+		(property "Reference" "#PWR0523"
+			(at 391.16 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 391.16 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 391.16 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 391.16 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 391.16 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d60b01f1-163e-418f-af90-776396206b23")
+		)
+		(instances
+			(project "Stepper Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
+					(reference "#PWR0523")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 373.38 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "209e8e35-f3d9-483a-a282-9565d1e781e5")
+		(property "Reference" "#PWR0524"
+			(at 373.38 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_POWER"
+			(at 373.38 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 373.38 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 373.38 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 373.38 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2ea7af9-6b26-4b2c-a308-bea2cc48068f")
+		)
+		(instances
+			(project "Stepper Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
+					(reference "#PWR0524")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VBUS_IN"
+		(at 293.37 194.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "acd995c7-bbbb-4aba-ae3e-7757f9f8280e")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 264.16 30.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ecf7b10-7577-40b3-9f06-0a0b126e35a8")
+		(property "Reference" "R47"
+			(at 264.16 25.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 264.16 27.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 264.16 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 264.16 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C105577"
+			(at 264.16 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 264.16 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0805FR-07100RL"
+			(at 264.16 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0045"
+			(at 264.16 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6bf3bc88-0f00-42f6-a903-02d95faf6415")
+		)
+		(pin "2"
+			(uuid "91e6ddaf-74f3-42e8-b677-cf599b3b87c0")
+		)
+		(instances
+			(project "Stepper Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
+					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 256.54 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1585d199-5460-4ce0-bac3-0ee7bac4301b")
+		(property "Reference" "#PWR0525"
+			(at 256.54 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 256.54 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 256.54 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3464c25d-0842-4f72-889a-3930db2a2815")
+		)
+		(instances
+			(project "Stepper Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
+					(reference "#PWR0525")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 256.54 30.48) (xy 260.35 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "248714de-68ac-42ff-924f-37ddff708146")
+	)
+	(wire
+		(pts
+			(xy 267.97 30.48) (xy 273.05 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "506b15ef-bd2f-40c3-9b11-eaca6d52bcc6")
+	)
+	(wire
+		(pts
+			(xy 280.67 30.48) (xy 284.48 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6ce4a1d-3650-481d-95c5-d2a6fb161a92")
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 284.48 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "77cfc60b-0a27-4b0a-8b15-b4140f6bd8ab")
+		(property "Reference" "#PWR0526"
+			(at 284.48 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 284.48 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 284.48 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 284.48 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 284.48 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c9b506d5-2d14-4397-b605-79ff68345b4e")
+		)
+		(instances
+			(project "Stepper Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
+					(reference "#PWR0526")
 					(unit 1)
 				)
 			)
