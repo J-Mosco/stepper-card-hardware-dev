@@ -1,0 +1,116 @@
+{
+  "name": "Stepper card",
+  "what": "Plug-in card that holds 8 stepper motor drivers for the open source robot controller.",
+  "draft": "Draft. The schematic still needs fixes. Only the shared card section is placed; the driver sockets and connectors are not. Do not order this board.",
+  "highlights": [
+    [
+      "8",
+      "",
+      "stepper motors"
+    ],
+    [
+      "16",
+      "",
+      "step and direction lines"
+    ]
+  ],
+  "specs": {
+    "Size": "85 × 100 mm",
+    "Layers": "4",
+    "Drivers": "StepStick modules",
+    "Driver settings": "SPI or UART",
+    "MCU": "STM32F411"
+  },
+  "guide": [
+    {
+      "title": "Card connector",
+      "text": "Plugs into the backplane. Brings in power, 16 signal lines, and a serial link to the microcontroller.",
+      "sheets": [
+        "FPGA Connector"
+      ],
+      "main": [
+        "J1"
+      ]
+    },
+    {
+      "title": "Microcontroller",
+      "text": "Sets up the motor drivers, and watches supply voltage and current.",
+      "sheets": [
+        "MCU"
+      ],
+      "main": [
+        "U1"
+      ]
+    },
+    {
+      "title": "Driver sockets",
+      "text": "Each motor has a socket for a StepStick driver module, so a driver can be swapped by hand.",
+      "sheets": [
+        "STEPSTICK*"
+      ],
+      "main": [
+        "J12",
+        "J13"
+      ]
+    },
+    {
+      "title": "Driver settings",
+      "text": "Shift registers switch each driver on and pick which one the microcontroller talks to. A jumper per driver chooses SPI or UART.",
+      "sheets": [
+        "StepSticks"
+      ],
+      "main": [
+        "U87",
+        "U19",
+        "JP1"
+      ],
+      "parts": [
+        "U87",
+        "U88",
+        "U89",
+        "U90",
+        "U19",
+        "U20",
+        "U21",
+        "U22",
+        "JP1",
+        "JP2",
+        "JP3",
+        "JP4",
+        "JP5",
+        "JP6",
+        "JP7",
+        "JP8"
+      ]
+    },
+    {
+      "title": "Motor supply",
+      "text": "The motors have their own supply input with surge protection. Two sensors measure the total current and any current leaking through the ground.",
+      "sheets": [
+        "StepSticks"
+      ],
+      "main": [
+        "J11",
+        "U17",
+        "U24"
+      ],
+      "parts": [
+        "J11",
+        "U17",
+        "U23",
+        "U24",
+        "C26",
+        "C27",
+        "C28",
+        "C29",
+        "C30",
+        "C31",
+        "C32",
+        "C33"
+      ]
+    }
+  ],
+  "prices_checked": "2026-12-30",
+  "repo": "https://github.com/J-Mosco/stepper-card-hardware-dev",
+  "view": "https://j-mosco.github.io/stepper-card-hardware-dev/"
+}
