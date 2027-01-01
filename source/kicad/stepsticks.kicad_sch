@@ -4634,6 +4634,121 @@
   (symbol "BOM_Accessory_0_1" (rectangle (start -3.81 1.65) (end 3.81 -1.65) (stroke (width 0.2) (type default)) (fill (type background))))
   (embedded_fonts no)
  )
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 237.49 240.03)
@@ -31563,4 +31678,370 @@
 		)
 		(instances (project "Stepper Card Module" (path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5" (reference "SH8") (unit 1))))
  )
+	(symbol
+		(lib_id "power:VBUS")
+		(at 284.48 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c63dec5d-2c4b-41f1-a0d2-1756ccccf6a6")
+		(property "Reference" "#PWR0531"
+			(at 284.48 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 284.48 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 284.48 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 284.48 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 284.48 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfe0c205-bf03-48ac-8fb4-557ea31d59d4")
+		)
+		(instances
+			(project "Stepper Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
+					(reference "#PWR0531")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 284.48 167.64) (xy 284.48 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e06c23a8-7559-4285-b690-edc0b84f07b6")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 284.48 170.18 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53a69169-7be5-4328-b38d-ac2f93e8a9a7")
+		(property "Reference" "#FLG5"
+			(at 284.48 172.085 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 284.48 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 284.48 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 284.48 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 284.48 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1207691-fe32-4681-811e-8bc1836e300e")
+		)
+		(instances
+			(project "Stepper Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
+					(reference "#FLG5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 304.8 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "01a407b8-3c2c-468a-ab01-f99a4bd621d3")
+		(property "Reference" "#PWR0532"
+			(at 304.8 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_POWER"
+			(at 304.8 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 304.8 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.8 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 304.8 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "74c8a7a0-0de0-49f4-a0c0-b1e421a6adbd")
+		)
+		(instances
+			(project "Stepper Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
+					(reference "#PWR0532")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 304.8 167.64) (xy 304.8 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e8f4b02-375a-440a-a5b7-60777546fc52")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 304.8 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "363a9ccb-6604-4cc8-b885-682ce437e3b3")
+		(property "Reference" "#FLG6"
+			(at 304.8 165.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 304.8 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 304.8 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.8 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 304.8 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57584da2-3af8-446a-8f63-c60d238247b6")
+		)
+		(instances
+			(project "Stepper Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/50aaf102-4fde-4080-8ed8-817c037cefa5"
+					(reference "#FLG6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 91.44 245.11)
+		(uuid "dc60e98c-fc55-47f5-b949-051d789ef233")
+	)
+	(no_connect
+		(at 204.47 54.61)
+		(uuid "d5287e5d-11fb-4555-bfb2-9d2def8e8e90")
+	)
+	(no_connect
+		(at 204.47 82.55)
+		(uuid "7fbf4cde-3b1d-45df-9c22-054db58b03cd")
+	)
+	(no_connect
+		(at 204.47 110.49)
+		(uuid "0d0b1436-0b94-4843-9bd0-074ac6d1fdb6")
+	)
+	(no_connect
+		(at 204.47 138.43)
+		(uuid "ef81ad4b-2e6a-400b-8966-278143d245e4")
+	)
+	(no_connect
+		(at 204.47 166.37)
+		(uuid "6f8183d9-bb61-4160-a9ff-e6be5c95c974")
+	)
+	(no_connect
+		(at 204.47 194.31)
+		(uuid "6f9cdd5e-c52d-40dc-9eac-cde08770d92c")
+	)
+	(no_connect
+		(at 204.47 222.25)
+		(uuid "6d288f85-2d9f-4917-aac8-b56474a65f99")
+	)
+	(no_connect
+		(at 204.47 250.19)
+		(uuid "bc458bb0-d4ea-49b1-9b99-9f1a6e0d9f99")
+	)
 )
