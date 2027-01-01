@@ -947,7 +947,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical_SMD_Pin1Left"
+		(property "Footprint" "footprints:PM2.54-1x8PLT-H8.5-R"
 			(at 133.35 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -958,7 +958,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/64ddc042003354835c1d13ade3a99e71.pdf?productCode=C55218899"
 			(at 133.35 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -974,6 +974,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C55218899"
+			(at 133.35 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SHOU HAN"
+			(at 133.35 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "PM2.54-1x8PLT-H8.5-R"
+			(at 133.35 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.2047"
+			(at 133.35 92.71 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1073,7 +1109,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical_SMD_Pin1Left"
+		(property "Footprint" "footprints:PM2.54-1x8PLT-H8.5-R"
 			(at 153.67 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1084,7 +1120,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/64ddc042003354835c1d13ade3a99e71.pdf?productCode=C55218899"
 			(at 153.67 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1100,6 +1136,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C55218899"
+			(at 153.67 90.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SHOU HAN"
+			(at 153.67 90.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "PM2.54-1x8PLT-H8.5-R"
+			(at 153.67 90.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.2047"
+			(at 153.67 90.17 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)

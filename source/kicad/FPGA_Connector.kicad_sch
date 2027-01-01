@@ -5107,7 +5107,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d1dac3d97fea3dd0a8246552f129814d.pdf?productCode=C34413591"
 			(at 48.26 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5129,7 +5129,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C2883281"
+		(property "LCSC#" "C34413591"
 			(at 48.26 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5140,7 +5140,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XKB Connection"
+		(property "Manufacturer" "Liansheng"
 			(at 48.26 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5151,11 +5151,38 @@
 				)
 			)
 		)
-		(property "Part Number" "X4621WR-2x25I-C40D28"
+		(property "Part Number" "1010200095"
 			(at 48.26 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Original part" "X4621WR-2x25I-C40D28 (C2883281, 2 A/contact)"
+			(at 48.26 67.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly note" "1.5 A/contact maximum for 1010200095. Verify mating height and per-pin current before layout."
+			(at 48.26 67.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.2875"
+			(at 48.26 67.31 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
